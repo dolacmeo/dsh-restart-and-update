@@ -141,7 +141,7 @@ Host 对**每个变过的插件**都只能回 404：页面报 `N entries did not
 dsh plugin add dsh-restart-and-update
 ```
 
-版本兼容：Node.js 20+，dsh `>=0.2.0-rc.1 <0.3.0-0`。
+版本兼容：Node.js 20+，dsh `>=0.2.0-rc.1 <0.4.0-0`（含 0.3.0 系列）。
 
 ## 开发
 

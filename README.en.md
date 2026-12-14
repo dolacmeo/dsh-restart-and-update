@@ -155,7 +155,7 @@ gap — on Windows:
 dsh plugin add dsh-restart-and-update
 ```
 
-Compatible with Node.js 20+ and dsh `>=0.2.0-rc.1 <0.3.0-0`.
+Compatible with Node.js 20+ and dsh `>=0.2.0-rc.1 <0.4.0-0` (including the 0.3.0 series).
 
 ## Development
 
